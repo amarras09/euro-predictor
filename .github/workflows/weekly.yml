@@ -1,0 +1,63 @@
+name: Weekly predictions
+on:
+  schedule:
+    - cron: "17 5 * * 2"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "update or warmup"
+        type: choice
+        options: [update, warmup]
+        default: update
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: predictions
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack the program (first run only)
+        run: |
+          if [ -f euro-predictor.zip ]; then
+            unzip -q -o euro-predictor.zip -x 'euro-predictor/.github/*' -d /tmp/u
+            cp -r /tmp/u/euro-predictor/. .
+            git rm -q euro-predictor.zip
+            git config user.name "predictor-bot"
+            git config user.email "predictor-bot@users.noreply.github.com"
+            git add -A && git commit -m "Unpack program" && git push
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: data/cache
+          key: api-cache-${{ github.run_id }}
+          restore-keys: api-cache-
+      - name: Download and predict
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+          SIMS: "5000"
+        run: python -m predictor ${{ github.event.inputs.mode || 'update' }}
+      - name: Save data
+        run: |
+          git config user.name "predictor-bot"
+          git config user.email "predictor-bot@users.noreply.github.com"
+          git add -A data site
+          git commit -m "Weekly update $(date -u +%F)" || echo "nothing to commit"
+          git push
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
