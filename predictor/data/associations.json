@@ -1,0 +1,1176 @@
+{
+ "_note": "2027-28 ranks/coefficients = UEFA five-year association coefficients at end of 2025-26 (2021-22..2025-26). coeff_base_2022_26 = season coefficients 2022-23..2025-26 used for the 2022-27 ranking (2028-29 places). Source: Wikipedia/UEFA, Nov 2026.",
+ "associations": [
+  {
+   "code": "ENG",
+   "name": "England",
+   "api_country": "England",
+   "league_names": [
+    "Premier League"
+   ],
+   "rank_2728": 1,
+   "coeff_2728": 119.519,
+   "coeff_base_2022_26": [
+    23.0,
+    17.375,
+    29.464,
+    28.68
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "ITA",
+   "name": "Italy",
+   "api_country": "Italy",
+   "league_names": [
+    "Serie A"
+   ],
+   "rank_2728": 2,
+   "coeff_2728": 99.946,
+   "coeff_base_2022_26": [
+    22.357,
+    21.0,
+    21.875,
+    19.0
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "ESP",
+   "name": "Spain",
+   "api_country": "Spain",
+   "league_names": [
+    "La Liga"
+   ],
+   "rank_2728": 3,
+   "coeff_2728": 97.046,
+   "coeff_base_2022_26": [
+    16.571,
+    16.062,
+    23.892,
+    22.093
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "GER",
+   "name": "Germany",
+   "api_country": "Germany",
+   "league_names": [
+    "Bundesliga"
+   ],
+   "rank_2728": 4,
+   "coeff_2728": 92.902,
+   "coeff_base_2022_26": [
+    17.125,
+    19.357,
+    18.421,
+    21.785
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "FRA",
+   "name": "France",
+   "api_country": "France",
+   "league_names": [
+    "Ligue 1"
+   ],
+   "rank_2728": 5,
+   "coeff_2728": 83.498,
+   "coeff_base_2022_26": [
+    12.583,
+    16.25,
+    17.928,
+    18.321
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "POR",
+   "name": "Portugal",
+   "api_country": "Portugal",
+   "league_names": [
+    "Primeira Liga",
+    "Liga Portugal"
+   ],
+   "rank_2728": 6,
+   "coeff_2728": 73.166,
+   "coeff_base_2022_26": [
+    12.5,
+    11.0,
+    16.25,
+    20.5
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "NED",
+   "name": "Netherlands",
+   "api_country": "Netherlands",
+   "league_names": [
+    "Eredivisie"
+   ],
+   "rank_2728": 7,
+   "coeff_2728": 67.929,
+   "coeff_base_2022_26": [
+    13.5,
+    10.0,
+    15.25,
+    9.979
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "BEL",
+   "name": "Belgium",
+   "api_country": "Belgium",
+   "league_names": [
+    "Jupiler Pro League",
+    "Pro League"
+   ],
+   "rank_2728": 8,
+   "coeff_2728": 62.25,
+   "coeff_base_2022_26": [
+    14.2,
+    14.4,
+    15.65,
+    11.4
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 30,
+    "top_group": 6,
+    "round_robins": 2,
+    "halve_points": true,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "TUR",
+   "name": "Türkiye",
+   "api_country": "Turkey",
+   "league_names": [
+    "Süper Lig",
+    "Super Lig"
+   ],
+   "rank_2728": 9,
+   "coeff_2728": 51.875,
+   "coeff_base_2022_26": [
+    11.8,
+    12.0,
+    10.3,
+    11.075
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "CZE",
+   "name": "Czechia",
+   "api_country": "Czech-Republic",
+   "league_names": [
+    "Czech Liga",
+    "1. Liga",
+    "Chance Liga"
+   ],
+   "rank_2728": 10,
+   "coeff_2728": 48.525,
+   "coeff_base_2022_26": [
+    6.75,
+    13.5,
+    10.55,
+    11.025
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 30,
+    "top_group": 6,
+    "round_robins": 1,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "GRE",
+   "name": "Greece",
+   "api_country": "Greece",
+   "league_names": [
+    "Super League 1"
+   ],
+   "rank_2728": 11,
+   "coeff_2728": 48.412,
+   "coeff_base_2022_26": [
+    2.125,
+    11.4,
+    12.687,
+    14.2
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 26,
+    "top_group": 4,
+    "round_robins": 2,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "POL",
+   "name": "Poland",
+   "api_country": "Poland",
+   "league_names": [
+    "Ekstraklasa"
+   ],
+   "rank_2728": 12,
+   "coeff_2728": 46.75,
+   "coeff_base_2022_26": [
+    7.75,
+    6.875,
+    11.75,
+    15.75
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "DEN",
+   "name": "Denmark",
+   "api_country": "Denmark",
+   "league_names": [
+    "Superliga"
+   ],
+   "rank_2728": 13,
+   "coeff_2728": 42.106,
+   "coeff_base_2022_26": [
+    5.9,
+    8.5,
+    7.656,
+    12.25
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 22,
+    "top_group": 6,
+    "round_robins": 2,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "NOR",
+   "name": "Norway",
+   "api_country": "Norway",
+   "league_names": [
+    "Eliteserien"
+   ],
+   "rank_2728": 14,
+   "coeff_2728": 41.237,
+   "coeff_base_2022_26": [
+    5.75,
+    8.0,
+    11.812,
+    8.05
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "CYP",
+   "name": "Cyprus",
+   "api_country": "Cyprus",
+   "league_names": [
+    "1. Division",
+    "First Division"
+   ],
+   "rank_2728": 15,
+   "coeff_2728": 35.693,
+   "coeff_base_2022_26": [
+    5.1,
+    3.75,
+    10.562,
+    12.156
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 26,
+    "top_group": 6,
+    "round_robins": 2,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "SUI",
+   "name": "Switzerland",
+   "api_country": "Switzerland",
+   "league_names": [
+    "Super League"
+   ],
+   "rank_2728": 16,
+   "coeff_2728": 34.7,
+   "coeff_base_2022_26": [
+    8.5,
+    5.2,
+    7.05,
+    6.2
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 33,
+    "top_group": 6,
+    "round_robins": 1,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "AUT",
+   "name": "Austria",
+   "api_country": "Austria",
+   "league_names": [
+    "Bundesliga"
+   ],
+   "rank_2728": 17,
+   "coeff_2728": 33.85,
+   "coeff_base_2022_26": [
+    4.9,
+    4.8,
+    9.65,
+    4.1
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 22,
+    "top_group": 6,
+    "round_robins": 2,
+    "halve_points": true,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "SCO",
+   "name": "Scotland",
+   "api_country": "Scotland",
+   "league_names": [
+    "Premiership"
+   ],
+   "rank_2728": 18,
+   "coeff_2728": 32.05,
+   "coeff_base_2022_26": [
+    3.5,
+    6.4,
+    9.25,
+    5.0
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 33,
+    "top_group": 6,
+    "round_robins": 1,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "SWE",
+   "name": "Sweden",
+   "api_country": "Sweden",
+   "league_names": [
+    "Allsvenskan"
+   ],
+   "rank_2728": 19,
+   "coeff_2728": 29.625,
+   "coeff_base_2022_26": [
+    6.25,
+    1.875,
+    11.375,
+    5.0
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "CRO",
+   "name": "Croatia",
+   "api_country": "Croatia",
+   "league_names": [
+    "HNL",
+    "Prva HNL"
+   ],
+   "rank_2728": 20,
+   "coeff_2728": 28.156,
+   "coeff_base_2022_26": [
+    3.375,
+    5.875,
+    5.875,
+    7.031
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "ISR",
+   "name": "Israel",
+   "api_country": "Israel",
+   "league_names": [
+    "Ligat Ha'al",
+    "Ligat ha'Al"
+   ],
+   "rank_2728": 21,
+   "coeff_2728": 27.5,
+   "coeff_base_2022_26": [
+    6.25,
+    8.75,
+    2.875,
+    2.875
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 26,
+    "top_group": 6,
+    "round_robins": 2,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "HUN",
+   "name": "Hungary",
+   "api_country": "Hungary",
+   "league_names": [
+    "NB I"
+   ],
+   "rank_2728": 22,
+   "coeff_2728": 27.187,
+   "coeff_base_2022_26": [
+    5.875,
+    4.5,
+    6.625,
+    7.437
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "UKR",
+   "name": "Ukraine",
+   "api_country": "Ukraine",
+   "league_names": [
+    "Premier League"
+   ],
+   "rank_2728": 23,
+   "coeff_2728": 25.912,
+   "coeff_base_2022_26": [
+    5.7,
+    4.1,
+    3.6,
+    8.312
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "SRB",
+   "name": "Serbia",
+   "api_country": "Serbia",
+   "league_names": [
+    "Super Liga"
+   ],
+   "rank_2728": 24,
+   "coeff_2728": 25.75,
+   "coeff_base_2022_26": [
+    5.375,
+    1.4,
+    3.725,
+    5.75
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 30,
+    "top_group": 8,
+    "round_robins": 1,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "ROU",
+   "name": "Romania",
+   "api_country": "Romania",
+   "league_names": [
+    "Liga I",
+    "SuperLiga"
+   ],
+   "rank_2728": 25,
+   "coeff_2728": 25.25,
+   "coeff_base_2022_26": [
+    6.25,
+    3.25,
+    7.75,
+    5.75
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 30,
+    "top_group": 6,
+    "round_robins": 2,
+    "halve_points": true,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "SVN",
+   "name": "Slovenia",
+   "api_country": "Slovenia",
+   "league_names": [
+    "1. SNL",
+    "Prva Liga"
+   ],
+   "rank_2728": 26,
+   "coeff_2728": 24.468,
+   "coeff_base_2022_26": [
+    2.125,
+    3.875,
+    9.093,
+    6.375
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "AZE",
+   "name": "Azerbaijan",
+   "api_country": "Azerbaijan",
+   "league_names": [
+    "Premyer Liqa",
+    "Premier League"
+   ],
+   "rank_2728": 27,
+   "coeff_2728": 22.937,
+   "coeff_base_2022_26": [
+    4.0,
+    5.875,
+    2.875,
+    5.812
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "RUS",
+   "name": "Russia",
+   "api_country": "Russia",
+   "league_names": [
+    "Premier League"
+   ],
+   "rank_2728": 28,
+   "coeff_2728": 22.632,
+   "coeff_base_2022_26": [
+    4.333,
+    4.333,
+    4.333,
+    4.333
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": false
+  },
+  {
+   "code": "SVK",
+   "name": "Slovakia",
+   "api_country": "Slovakia",
+   "league_names": [
+    "Super Liga",
+    "Niké liga"
+   ],
+   "rank_2728": 29,
+   "coeff_2728": 22.375,
+   "coeff_base_2022_26": [
+    6.0,
+    5.0,
+    4.625,
+    2.625
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 22,
+    "top_group": 6,
+    "round_robins": 2,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "BUL",
+   "name": "Bulgaria",
+   "api_country": "Bulgaria",
+   "league_names": [
+    "First League",
+    "Parva Liga"
+   ],
+   "rank_2728": 30,
+   "coeff_2728": 21.062,
+   "coeff_base_2022_26": [
+    4.5,
+    4.375,
+    3.625,
+    5.187
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 30,
+    "top_group": 4,
+    "round_robins": 2,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "IRL",
+   "name": "Republic of Ireland",
+   "api_country": "Ireland",
+   "league_names": [
+    "Premier Division"
+   ],
+   "rank_2728": 31,
+   "coeff_2728": 17.343,
+   "coeff_base_2022_26": [
+    3.375,
+    1.5,
+    5.343,
+    4.25
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "ISL",
+   "name": "Iceland",
+   "api_country": "Iceland",
+   "league_names": [
+    "Úrvalsdeild",
+    "Besta deild"
+   ],
+   "rank_2728": 32,
+   "coeff_2728": 16.52,
+   "coeff_base_2022_26": [
+    3.0,
+    3.833,
+    4.562,
+    3.625
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "ARM",
+   "name": "Armenia",
+   "api_country": "Armenia",
+   "league_names": [
+    "Premier League"
+   ],
+   "rank_2728": 33,
+   "coeff_2728": 15.062,
+   "coeff_base_2022_26": [
+    2.375,
+    2.25,
+    4.375,
+    4.187
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "MDA",
+   "name": "Moldova",
+   "api_country": "Moldova",
+   "league_names": [
+    "Super Liga",
+    "Liga"
+   ],
+   "rank_2728": 34,
+   "coeff_2728": 14.625,
+   "coeff_base_2022_26": [
+    3.75,
+    2.0,
+    2.125,
+    1.5
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "FIN",
+   "name": "Finland",
+   "api_country": "Finland",
+   "league_names": [
+    "Veikkausliiga"
+   ],
+   "rank_2728": 35,
+   "coeff_2728": 14.0,
+   "coeff_base_2022_26": [
+    2.625,
+    1.75,
+    2.25,
+    3.625
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "KOS",
+   "name": "Kosovo",
+   "api_country": "Kosovo",
+   "league_names": [
+    "Superliga"
+   ],
+   "rank_2728": 36,
+   "coeff_2728": 13.989,
+   "coeff_base_2022_26": [
+    2.875,
+    3.0,
+    2.0,
+    3.781
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "KAZ",
+   "name": "Kazakhstan",
+   "api_country": "Kazakhstan",
+   "league_names": [
+    "Premier League"
+   ],
+   "rank_2728": 37,
+   "coeff_2728": 13.75,
+   "coeff_base_2022_26": [
+    1.125,
+    3.125,
+    3.0,
+    3.625
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "BIH",
+   "name": "Bosnia and Herzegovina",
+   "api_country": "Bosnia",
+   "league_names": [
+    "Premijer Liga"
+   ],
+   "rank_2728": 38,
+   "coeff_2728": 13.718,
+   "coeff_base_2022_26": [
+    2.0,
+    2.25,
+    4.531,
+    3.312
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "LVA",
+   "name": "Latvia",
+   "api_country": "Latvia",
+   "league_names": [
+    "Virsliga"
+   ],
+   "rank_2728": 39,
+   "coeff_2728": 12.875,
+   "coeff_base_2022_26": [
+    2.75,
+    1.625,
+    3.875,
+    2.0
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "FRO",
+   "name": "Faroe Islands",
+   "api_country": "Faroe-Islands",
+   "league_names": [
+    "Meistaradeildin",
+    "Premier League"
+   ],
+   "rank_2728": 40,
+   "coeff_2728": 9.75,
+   "coeff_base_2022_26": [
+    2.25,
+    2.75,
+    1.5,
+    1.75
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "MLT",
+   "name": "Malta",
+   "api_country": "Malta",
+   "league_names": [
+    "Premier League"
+   ],
+   "rank_2728": 41,
+   "coeff_2728": 9.0,
+   "coeff_base_2022_26": [
+    2.625,
+    1.5,
+    1.0,
+    2.0
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "LIE",
+   "name": "Liechtenstein",
+   "api_country": "Liechtenstein",
+   "league_names": [],
+   "rank_2728": 42,
+   "coeff_2728": 8.5,
+   "coeff_base_2022_26": [
+    6.5,
+    0.5,
+    0.5,
+    1.0
+   ],
+   "calendar_year": false,
+   "has_league": false,
+   "in_uefa": true
+  },
+  {
+   "code": "EST",
+   "name": "Estonia",
+   "api_country": "Estonia",
+   "league_names": [
+    "Meistriliiga"
+   ],
+   "rank_2728": 43,
+   "coeff_2728": 8.207,
+   "coeff_base_2022_26": [
+    1.166,
+    0.125,
+    1.625,
+    1.625
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "ALB",
+   "name": "Albania",
+   "api_country": "Albania",
+   "league_names": [
+    "Superliga"
+   ],
+   "rank_2728": 44,
+   "coeff_2728": 8.125,
+   "coeff_base_2022_26": [
+    0.875,
+    2.125,
+    1.25,
+    2.25
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "MKD",
+   "name": "North Macedonia",
+   "api_country": "Macedonia",
+   "league_names": [
+    "First League",
+    "Prva Liga"
+   ],
+   "rank_2728": 45,
+   "coeff_2728": 7.759,
+   "coeff_base_2022_26": [
+    1.625,
+    1.5,
+    0.666,
+    3.343
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "LTU",
+   "name": "Lithuania",
+   "api_country": "Lithuania",
+   "league_names": [
+    "A Lyga"
+   ],
+   "rank_2728": 46,
+   "coeff_2728": 7.75,
+   "coeff_base_2022_26": [
+    2.375,
+    1.125,
+    1.375,
+    1.125
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "NIR",
+   "name": "Northern Ireland",
+   "api_country": "Northern-Ireland",
+   "league_names": [
+    "Premiership"
+   ],
+   "rank_2728": 47,
+   "coeff_2728": 7.25,
+   "coeff_base_2022_26": [
+    1.25,
+    1.125,
+    1.5,
+    1.75
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 33,
+    "top_group": 6,
+    "round_robins": 1,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "GIB",
+   "name": "Gibraltar",
+   "api_country": "Gibraltar",
+   "league_names": [
+    "Premier Division",
+    "National League"
+   ],
+   "rank_2728": 48,
+   "coeff_2728": 7.124,
+   "coeff_base_2022_26": [
+    0.875,
+    0.166,
+    1.5,
+    3.333
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "AND",
+   "name": "Andorra",
+   "api_country": "Andorra",
+   "league_names": [
+    "Primera Divisió"
+   ],
+   "rank_2728": 49,
+   "coeff_2728": 6.832,
+   "coeff_base_2022_26": [
+    0.666,
+    1.666,
+    1.0,
+    2.0
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "BLR",
+   "name": "Belarus",
+   "api_country": "Belarus",
+   "league_names": [
+    "Premier League",
+    "Vysshaya Liga"
+   ],
+   "rank_2728": 50,
+   "coeff_2728": 6.625,
+   "coeff_base_2022_26": [
+    0.625,
+    1.75,
+    1.875,
+    2.125
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "LUX",
+   "name": "Luxembourg",
+   "api_country": "Luxembourg",
+   "league_names": [
+    "National Division"
+   ],
+   "rank_2728": 51,
+   "coeff_2728": 6.625,
+   "coeff_base_2022_26": [
+    1.125,
+    2.25,
+    1.25,
+    0.75
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "MNE",
+   "name": "Montenegro",
+   "api_country": "Montenegro",
+   "league_names": [
+    "First League",
+    "Prva Liga"
+   ],
+   "rank_2728": 52,
+   "coeff_2728": 6.583,
+   "coeff_base_2022_26": [
+    1.0,
+    1.333,
+    2.5,
+    1.0
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "GEO",
+   "name": "Georgia",
+   "api_country": "Georgia",
+   "league_names": [
+    "Erovnuli Liga",
+    "Crystalbet Erovnuli Liga"
+   ],
+   "rank_2728": 53,
+   "coeff_2728": 6.0,
+   "coeff_base_2022_26": [
+    1.125,
+    1.25,
+    1.25,
+    1.125
+   ],
+   "calendar_year": true,
+   "has_league": true,
+   "in_uefa": true
+  },
+  {
+   "code": "WAL",
+   "name": "Wales",
+   "api_country": "Wales",
+   "league_names": [
+    "Premier League",
+    "Cymru Premier"
+   ],
+   "rank_2728": 54,
+   "coeff_2728": 5.624,
+   "coeff_base_2022_26": [
+    1.166,
+    0.625,
+    2.0,
+    0.333
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true,
+   "split": {
+    "regular_rounds": 22,
+    "top_group": 6,
+    "round_robins": 2,
+    "halve_points": false,
+    "note": "verify each season"
+   }
+  },
+  {
+   "code": "SMR",
+   "name": "San Marino",
+   "api_country": "San-Marino",
+   "league_names": [
+    "Campionato",
+    "Campionato Sammarinese"
+   ],
+   "rank_2728": 55,
+   "coeff_2728": 2.831,
+   "coeff_base_2022_26": [
+    0.833,
+    0.333,
+    0.666,
+    0.833
+   ],
+   "calendar_year": false,
+   "has_league": true,
+   "in_uefa": true
+  }
+ ]
+}

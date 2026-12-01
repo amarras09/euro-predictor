@@ -1,0 +1,20 @@
+{
+  "_help": "Manual corrections. Team names are matched case-insensitively (exact name or alias). Edit and rerun.",
+  "cup_winners": {
+    "_example_ENG": "Chelsea"
+  },
+  "point_deductions": {
+    "_example_ITA": {"Juventus": 10}
+  },
+  "team_association": {
+    "_help": "Clubs that play in Europe but are not in their country's top division this season (e.g. relegated clubs, Liechtenstein clubs). Name -> association code.",
+    "FC Vaduz": "LIE",
+    "Vaduz": "LIE"
+  },
+  "league_ids": {
+    "_help": "Force an API-Football league id for an association if auto-discovery picks the wrong league, e.g. \"ENG\": 39"
+  },
+  "title_holders_already_known": {
+    "_help": "Set once the 2026-27 finals are played (team names): UCL, UEL, UECL"
+  }
+}
